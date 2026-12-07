@@ -93,7 +93,7 @@
         <version.org.jboss.resteasy>6.2.20.Final</version.org.jboss.resteasy>
 
         <version.junit>4.13.2</version.junit>
-        <version.org.junit>5.14.4</version.org.junit>
+        <version.org.junit>5.14.5</version.org.junit>
 
         <!-- Test only dependencies -->
         <version.org.wiremock>3.12.1</version.org.wiremock>
