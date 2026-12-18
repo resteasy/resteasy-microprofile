@@ -96,7 +96,7 @@
         <version.org.junit>5.14.5</version.org.junit>
 
         <!-- Test only dependencies -->
-        <version.org.wiremock>3.12.1</version.org.wiremock>
+        <version.org.wiremock>3.13.3</version.org.wiremock>
 
         <!-- Plugin Versions -->
         <version.spotless-maven-plugin>3.11.0</version.spotless-maven-plugin>
